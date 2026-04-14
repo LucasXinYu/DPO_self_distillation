@@ -1,0 +1,25 @@
+# 字节码和缓存
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# 日志文件
+*.log
+logs/
+wandb/
+
+# 模型输出和权重目录
+output/
+models/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+
+# 环境和 IDE
+.env
+venv/
+.venv/
+.vscode/
+.idea/
